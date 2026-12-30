@@ -22,7 +22,7 @@ export default async function ThankYou({
       <div className="text-5xl">🐾</div>
       <h1 className="mt-4 text-3xl font-bold text-stone-900">Thank you! We got your request.</h1>
       <p className="mt-3 text-stone-600">
-        Lisa will reach out shortly about your {service ?? "pet care"} — usually within the hour.
+        Lisa will call or text you about your {service ?? "pet care"}.
         Prefer to talk now?
       </p>
       <CallLink className="mt-6 rounded-xl bg-amber-500 px-6 py-3 font-semibold text-white transition hover:bg-amber-600">

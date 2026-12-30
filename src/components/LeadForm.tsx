@@ -64,7 +64,7 @@ export default function LeadForm({ variant, service }: { variant: string; servic
       </div>
       <div>
         <label className="block text-sm font-medium text-stone-700">Tell Lisa about your pet (optional)</label>
-        <textarea name="pet" rows={2} className={input} />
+        <textarea name="pet" rows={2} className={`${input} h-12 sm:h-auto`} />
       </div>
       <button
         type="submit"
@@ -79,7 +79,7 @@ export default function LeadForm({ variant, service }: { variant: string; servic
           <a href={SITE.phoneHref} className="font-semibold underline">{SITE.phone}</a>.
         </p>
       )}
-      <p className="text-center text-xs text-stone-500">No obligation — Lisa calls or texts you back within the hour.</p>
+      <p className="text-center text-xs text-stone-500">No obligation. Lisa will call or text you back.</p>
     </form>
   );
 }

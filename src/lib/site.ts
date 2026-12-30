@@ -68,6 +68,8 @@ export type Variant = {
   pitchLine: string;
   bullets: string[];
   steps: { title: string; body: string }[];
+  priceLine: string;
+  prices: [string, string][];
   metaTitle: string;
   metaDescription: string;
 };
@@ -80,7 +82,17 @@ type ServiceTemplate = {
   pitchLine: string;
   bullets: string[];
   steps: { title: string; body: string }[];
+  priceLine: string;
+  prices: [string, string][];
 };
+
+// From the pricing section of lisaluvspets.com (2026-12-30). Drop-in visits have no listed price, so none is shown.
+const WALK: [string, string] = ["Dog walk, 30-45 minutes", "$30"];
+const SITTING: [string, string][] = [
+  ["House and pet sitting with walks, one pet", "$100 a day"],
+  ["House and pet sitting with walks, two pets", "$120 a day"],
+  ["Each additional pet", "+$25"],
+];
 
 export const SERVICES: Record<string, ServiceTemplate> = {
   "dog-walking": {
@@ -89,11 +101,13 @@ export const SERVICES: Record<string, ServiceTemplate> = {
     hero: "/hero-dog-walking.jpg",
     sub: (city) =>
       `A real, local dog walker — not a rotating app. The same friendly face every walk, a photo after each one, and my own cell number. Now serving ${city}.`,
+    priceLine: "$30 for a 30-45 minute walk. No booking fees.",
+    prices: [WALK, ...SITTING],
     pitchLine: "One local walker — I keep a small route so every walk stays unrushed.",
     bullets: [
       "Trusted, one-on-one care",
       "Same-week start available",
-      "GPS-tracked walks + photo updates",
+      "A photo after every walk",
       "Local to Long Beach",
     ],
     steps: [
@@ -108,6 +122,8 @@ export const SERVICES: Record<string, ServiceTemplate> = {
     hero: "/hero-pet-sitting.jpg",
     sub: (city) =>
       `A real, local pet sitter — not an app. Your pet stays home on their own routine, with a photo after every visit and my own cell number. Now serving ${city}.`,
+    priceLine: "House and pet sitting is $100 a day. No booking fees.",
+    prices: [...SITTING, WALK],
     pitchLine: "One local sitter — I keep a small client list so every visit stays unrushed.",
     bullets: [
       "In-home visits — no kennels",
@@ -137,6 +153,8 @@ export function cityVariant(serviceKey: string, citySlug: string): Variant | nul
     service: t.service,
     pitchLine: t.pitchLine,
     bullets: t.bullets,
+    priceLine: t.priceLine,
+    prices: t.prices,
     steps: t.steps,
     metaTitle: `${t.label} in ${city.name}, CA | Lisa Luvs Pets`,
     metaDescription: `Trusted ${t.service} in ${city.name}. Photo updates, free meet & greet. Call ${SITE.phone}.`,

@@ -78,7 +78,7 @@ export default function LandingPage({ v }: { v: Variant }) {
           {/* Right: the form, visible on load */}
           <div id="book" className="rounded-2xl bg-white p-5 shadow-2xl ring-1 ring-black/5 sm:p-7">
             <div className="flex items-center gap-3">
-              <Image src="/lisa-portrait.webp" alt="Lisa" width={48} height={48} className="h-12 w-12 rounded-full object-cover ring-2 ring-amber-200" />
+              <Image src="/lisa-photo.webp" alt="Lisa" width={48} height={48} className="h-12 w-12 rounded-full object-cover ring-2 ring-amber-200" />
               <div>
                 <h2 className="text-lg font-bold text-stone-900">Get your free meet &amp; greet</h2>
                 <p className="text-xs text-stone-500">with Lisa — no obligation</p>
@@ -129,7 +129,7 @@ export default function LandingPage({ v }: { v: Variant }) {
       {/* Meet Lisa — real photo */}
       <section className="bg-amber-50/60">
         <div className="mx-auto grid max-w-4xl items-center gap-8 px-4 py-14 sm:grid-cols-[200px_1fr]">
-          <Image src="/lisa-portrait.webp" alt="Lisa, your local pet caregiver" width={200} height={200} className="mx-auto h-44 w-44 rounded-2xl object-cover shadow-md sm:h-48 sm:w-48" />
+          <Image src="/lisa-photo.webp" alt="Lisa, your local pet caregiver" width={200} height={200} className="mx-auto h-44 w-44 rounded-2xl object-cover shadow-md sm:h-48 sm:w-48" />
           <div>
             <h2 className="text-3xl font-bold text-stone-900">Hi, I&apos;m Lisa 👋</h2>
             <p className="mt-3 text-lg text-stone-600">

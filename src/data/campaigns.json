@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T16:00:25+00:00",
+  "generated": "2026-12-30T20:00:41+00:00",
   "client": "Lisa Luvs Pets",
   "customer_id": "8268791200",
   "keyword_planner_available": false,
@@ -7087,6 +7087,25 @@
           "status": "ENABLED",
           "final_url": "https://go.lisaluvspets.com/pet-sitting/long-beach",
           "keywords": [
+            {
+              "text": "dog sitter",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
             {
               "text": "dog sitter long beach",
               "match": "PHRASE",
@@ -14337,6 +14356,25 @@
           "final_url": "https://go.lisaluvspets.com/dog-walking/long-beach",
           "keywords": [
             {
+              "text": "dog walker",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
+            {
               "text": "dog walker long beach",
               "match": "PHRASE",
               "words": 4,
@@ -14513,6 +14551,25 @@
           "status": "ENABLED",
           "final_url": "https://go.lisaluvspets.com/pet-sitting/long-beach",
           "keywords": [
+            {
+              "text": "pet sitting",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
             {
               "text": "pet sitting long beach",
               "match": "PHRASE",
@@ -15221,6 +15278,25 @@
           "status": "ENABLED",
           "final_url": "https://go.lisaluvspets.com/pet-sitting/long-beach",
           "keywords": [
+            {
+              "text": "dog sitting",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
             {
               "text": "dog sitting long beach",
               "match": "PHRASE",
@@ -19631,6 +19707,44 @@
           "final_url": "https://go.lisaluvspets.com/pet-sitting/long-beach",
           "keywords": [
             {
+              "text": "cat sitting",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
+            {
+              "text": "cat sitter",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
+            {
               "text": "cat sitter long beach",
               "match": "PHRASE",
               "words": 4,
@@ -21434,6 +21548,25 @@
           "status": "ENABLED",
           "final_url": "https://go.lisaluvspets.com/dog-walking/long-beach",
           "keywords": [
+            {
+              "text": "dog walking",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
             {
               "text": "dog walking long beach",
               "match": "PHRASE",
@@ -26921,6 +27054,25 @@
           "status": "ENABLED",
           "final_url": "https://go.lisaluvspets.com/pet-sitting/long-beach",
           "keywords": [
+            {
+              "text": "pet sitter",
+              "match": "PHRASE",
+              "words": 2,
+              "status": "ENABLED",
+              "volume": null,
+              "cpc_low": null,
+              "cpc_high": null,
+              "perf": {
+                "impressions": 0,
+                "clicks": 0,
+                "cost": 0.0,
+                "conversions": 0.0,
+                "conv_value": 0.0,
+                "ctr": 0.0,
+                "avg_cpc": 0.0,
+                "quality_score": null
+              }
+            },
             {
               "text": "pet sitter long beach",
               "match": "PHRASE",
@@ -32610,6 +32762,10 @@
           "match": "BROAD"
         },
         {
+          "text": "business cards",
+          "match": "PHRASE"
+        },
+        {
           "text": "hiring",
           "match": "BROAD"
         },
@@ -32638,6 +32794,10 @@
           "match": "BROAD"
         },
         {
+          "text": "software",
+          "match": "PHRASE"
+        },
+        {
           "text": "courses",
           "match": "BROAD"
         },
@@ -32662,11 +32822,43 @@
           "match": "BROAD"
         },
         {
+          "text": "invoice",
+          "match": "PHRASE"
+        },
+        {
+          "text": "game",
+          "match": "PHRASE"
+        },
+        {
+          "text": "treadmill",
+          "match": "PHRASE"
+        },
+        {
           "text": "grooming",
           "match": "BROAD"
         },
         {
+          "text": "insurance",
+          "match": "PHRASE"
+        },
+        {
           "text": "how to",
+          "match": "PHRASE"
+        },
+        {
+          "text": "template",
+          "match": "PHRASE"
+        },
+        {
+          "text": "movie",
+          "match": "PHRASE"
+        },
+        {
+          "text": "employment",
+          "match": "PHRASE"
+        },
+        {
+          "text": "website",
           "match": "PHRASE"
         },
         {
@@ -32674,7 +32866,235 @@
           "match": "BROAD"
         },
         {
+          "text": "make money",
+          "match": "PHRASE"
+        },
+        {
+          "text": "business",
+          "match": "PHRASE"
+        },
+        {
+          "text": "websites",
+          "match": "PHRASE"
+        },
+        {
+          "text": "simulator",
+          "match": "PHRASE"
+        },
+        {
+          "text": "names",
+          "match": "PHRASE"
+        },
+        {
+          "text": "cheap",
+          "match": "PHRASE"
+        },
+        {
+          "text": "part time",
+          "match": "PHRASE"
+        },
+        {
+          "text": "opportunities",
+          "match": "PHRASE"
+        },
+        {
+          "text": "freelance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "site",
+          "match": "PHRASE"
+        },
+        {
+          "text": "logo",
+          "match": "PHRASE"
+        },
+        {
+          "text": "wanted",
+          "match": "PHRASE"
+        },
+        {
+          "text": "gps",
+          "match": "PHRASE"
+        },
+        {
+          "text": "rover",
+          "match": "PHRASE"
+        },
+        {
+          "text": "trainer",
+          "match": "PHRASE"
+        },
+        {
+          "text": "contract",
+          "match": "PHRASE"
+        },
+        {
+          "text": "international",
+          "match": "PHRASE"
+        },
+        {
+          "text": "average",
+          "match": "PHRASE"
+        },
+        {
+          "text": "pay",
+          "match": "PHRASE"
+        },
+        {
+          "text": "be a",
+          "match": "PHRASE"
+        },
+        {
+          "text": "robot",
+          "match": "PHRASE"
+        },
+        {
+          "text": "durham",
+          "match": "PHRASE"
+        },
+        {
+          "text": "petsmart",
+          "match": "PHRASE"
+        },
+        {
+          "text": "full time",
+          "match": "PHRASE"
+        },
+        {
+          "text": "app",
+          "match": "PHRASE"
+        },
+        {
+          "text": "insured",
+          "match": "PHRASE"
+        },
+        {
+          "text": "traveling",
+          "match": "PHRASE"
+        },
+        {
+          "text": "sites",
+          "match": "PHRASE"
+        },
+        {
+          "text": "flyer",
+          "match": "PHRASE"
+        },
+        {
+          "text": "trainers",
+          "match": "PHRASE"
+        },
+        {
+          "text": "flyers",
+          "match": "PHRASE"
+        },
+        {
+          "text": "license",
+          "match": "PHRASE"
+        },
+        {
+          "text": "worldwide",
+          "match": "PHRASE"
+        },
+        {
+          "text": "want to be",
+          "match": "PHRASE"
+        },
+        {
+          "text": "cheapest",
+          "match": "PHRASE"
+        },
+        {
+          "text": "groups",
+          "match": "PHRASE"
+        },
+        {
+          "text": "organizations",
+          "match": "PHRASE"
+        },
+        {
+          "text": "craigslist",
+          "match": "PHRASE"
+        },
+        {
+          "text": "meaning",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hoodie",
+          "match": "PHRASE"
+        },
+        {
+          "text": "yelp",
+          "match": "PHRASE"
+        },
+        {
+          "text": "apps",
+          "match": "PHRASE"
+        },
+        {
+          "text": "aggressive",
+          "match": "PHRASE"
+        },
+        {
+          "text": "bonded",
+          "match": "PHRASE"
+        },
+        {
+          "text": "certified",
+          "match": "PHRASE"
+        },
+        {
+          "text": "uber",
+          "match": "PHRASE"
+        },
+        {
+          "text": "wag",
+          "match": "PHRASE"
+        },
+        {
+          "text": "abroad",
+          "match": "PHRASE"
+        },
+        {
+          "text": "licensed",
+          "match": "PHRASE"
+        },
+        {
           "text": "become a",
+          "match": "PHRASE"
+        },
+        {
+          "text": "needed",
+          "match": "PHRASE"
+        },
+        {
+          "text": "care com",
+          "match": "PHRASE"
+        },
+        {
+          "text": "upright",
+          "match": "PHRASE"
+        },
+        {
+          "text": "indeed",
+          "match": "PHRASE"
+        },
+        {
+          "text": "being a",
+          "match": "PHRASE"
+        },
+        {
+          "text": "nextdoor",
+          "match": "PHRASE"
+        },
+        {
+          "text": "thumbtack",
+          "match": "PHRASE"
+        },
+        {
+          "text": "airbnb",
           "match": "PHRASE"
         },
         {
@@ -32686,11 +33106,67 @@
           "match": "PHRASE"
         },
         {
+          "text": "care dog",
+          "match": "PHRASE"
+        },
+        {
+          "text": "care pet",
+          "match": "PHRASE"
+        },
+        {
           "text": "sandy paws",
           "match": "PHRASE"
         },
         {
+          "text": "sitter com",
+          "match": "PHRASE"
+        },
+        {
+          "text": "their house",
+          "match": "PHRASE"
+        },
+        {
+          "text": "walking area",
+          "match": "PHRASE"
+        },
+        {
+          "text": "in circles",
+          "match": "PHRASE"
+        },
+        {
+          "text": "their home",
+          "match": "PHRASE"
+        },
+        {
           "text": "smiling dogs",
+          "match": "PHRASE"
+        },
+        {
+          "text": "trustedhousesitters",
+          "match": "PHRASE"
+        },
+        {
+          "text": "napps",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mixypaws",
+          "match": "PHRASE"
+        },
+        {
+          "text": "area near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "trusted house",
+          "match": "PHRASE"
+        },
+        {
+          "text": "yo dog",
+          "match": "PHRASE"
+        },
+        {
+          "text": "meowtel",
           "match": "PHRASE"
         }
       ],

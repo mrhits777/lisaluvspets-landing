@@ -60,7 +60,7 @@ export default function LeadForm({ variant, service }: { variant: string; servic
       </div>
       <div>
         <label className="block text-sm font-medium text-stone-700">Mobile number</label>
-        <input name="phone" type="tel" required autoComplete="tel" placeholder="(650) 000-0000" className={input} />
+        <input name="phone" type="tel" required autoComplete="tel" placeholder="(562) 000-0000" className={input} />
       </div>
       <div>
         <label className="block text-sm font-medium text-stone-700">Tell Lisa about your pet (optional)</label>

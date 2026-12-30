@@ -2,21 +2,20 @@
 
 export const SITE = {
   business: "Lisa Luvs Pets",
-  tagline: "Trusted pet care on the Peninsula",
+  tagline: "Trusted pet care in Long Beach",
   phone: "(650) 245-1496",
   phoneHref: "tel:+16502451496",
   smsHref: "sms:+16502451496",
   email: "koharalisa@gmail.com",
   emailHref: "mailto:koharalisa@gmail.com",
-  area: "Belmont & the Peninsula",
-  // The service area shown to visitors. MUST cover every city we run ads to, or a visitor
-  // lands on /dog-walking/burlingame and reads a service-area list that excludes Burlingame.
-  // Keep in sync with `cities` in clients/lisa-luvs-pets/client.json (the ad-side source of
-  // truth). Woodside / Atherton / Half Moon Bay are deliberately absent — Lisa confirmed
-  // 2026-07-31 she does not service them, and their ad groups are paused.
+  area: "Long Beach & nearby cities",
+  // The service area shown to visitors. MUST cover every city we run ads to. Keep in sync with
+  // `cities` in clients/lisa-luvs-pets/client.json (the ad-side source of truth). Lisa moved from
+  // Belmont to Long Beach; this is the list on her own site, lisaluvspets.com (2026-12-30).
   cities: [
-    "Belmont", "San Carlos", "San Mateo", "Redwood City", "Menlo Park",
-    "Foster City", "Burlingame", "Millbrae", "Hillsborough",
+    "Long Beach", "Signal Hill", "Lakewood", "Bellflower", "Paramount",
+    "Carson", "Wilmington", "San Pedro", "Seal Beach", "Los Alamitos",
+    "Rossmoor", "Hawaiian Gardens", "Cerritos",
   ],
 } as const;
 
@@ -42,20 +41,21 @@ export const TEXT_CONVERSION = {
   sendTo: "AW-1071985499/P3nTCPGk5M8cENvmlP8D",
 } as const;
 
-// The Peninsula cities we serve (City x Service matrix). slug drives the dynamic route.
+// The cities we serve (City x Service matrix). slug drives the dynamic route.
 export const CITIES = [
-  { name: "Belmont", slug: "belmont" },
-  { name: "San Carlos", slug: "san-carlos" },
-  { name: "San Mateo", slug: "san-mateo" },
-  { name: "Redwood City", slug: "redwood-city" },
-  { name: "Menlo Park", slug: "menlo-park" },
-  { name: "Foster City", slug: "foster-city" },
-  { name: "Burlingame", slug: "burlingame" },
-  { name: "Millbrae", slug: "millbrae" },
-  { name: "Hillsborough", slug: "hillsborough" },
-  { name: "Woodside", slug: "woodside" },
-  { name: "Atherton", slug: "atherton" },
-  { name: "Half Moon Bay", slug: "half-moon-bay" },
+  { name: "Long Beach", slug: "long-beach" },
+  { name: "Signal Hill", slug: "signal-hill" },
+  { name: "Lakewood", slug: "lakewood" },
+  { name: "Bellflower", slug: "bellflower" },
+  { name: "Paramount", slug: "paramount" },
+  { name: "Carson", slug: "carson" },
+  { name: "Wilmington", slug: "wilmington" },
+  { name: "San Pedro", slug: "san-pedro" },
+  { name: "Seal Beach", slug: "seal-beach" },
+  { name: "Los Alamitos", slug: "los-alamitos" },
+  { name: "Rossmoor", slug: "rossmoor" },
+  { name: "Hawaiian Gardens", slug: "hawaiian-gardens" },
+  { name: "Cerritos", slug: "cerritos" },
 ] as const;
 
 export type Variant = {
@@ -94,7 +94,7 @@ export const SERVICES: Record<string, ServiceTemplate> = {
       "Trusted, one-on-one care",
       "Same-week start available",
       "GPS-tracked walks + photo updates",
-      "Local to the Peninsula",
+      "Local to Long Beach",
     ],
     steps: [
       { title: "Book a free meet & greet", body: "We come meet you and your pup — no obligation, no pressure." },
@@ -139,6 +139,6 @@ export function cityVariant(serviceKey: string, citySlug: string): Variant | nul
     bullets: t.bullets,
     steps: t.steps,
     metaTitle: `${t.label} in ${city.name}, CA | Lisa Luvs Pets`,
-    metaDescription: `Trusted ${t.service} in ${city.name} & the Peninsula. Photo updates, free meet & greet. Call ${SITE.phone}.`,
+    metaDescription: `Trusted ${t.service} in ${city.name}. Photo updates, free meet & greet. Call ${SITE.phone}.`,
   };
 }

@@ -7,8 +7,8 @@ import "./globals.css";
 const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Lisa Luvs Pets — Trusted Pet Care on the Peninsula",
-  description: "Local dog walking and in-home pet care in Belmont & the Peninsula.",
+  title: "Lisa Luvs Pets — Trusted Pet Care in Long Beach",
+  description: "Local dog walking and in-home pet care in Long Beach, CA and nearby cities.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -69,7 +69,7 @@ function AdPreview({ ad, url }: { ad?: Ad; url: string }) {
 
 /** Pick a diverse handful of ad groups to showcase. */
 function pickExamples(ags: AdGroup[]): AdGroup[] {
-  const want = ["dog walker belmont", "pet sitter redwood city", "cat sitter san mateo", "dog walker near me"];
+  const want = ["dog walker long beach", "pet sitter lakewood", "cat sitter seal beach", "dog walking signal hill"];
   const picked: AdGroup[] = [];
   for (const w of want) {
     const m = ags.find((a) => a.name === w && a.ad);
